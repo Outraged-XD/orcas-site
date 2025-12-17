@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Southern Resident Orcas of Washington</title>
+<style>
+/* ===== RESET ===== */
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.9;color:#012a36;background:linear-gradient(to bottom,#023047,#219ebc,#8ecae6);}
+
+/* ===== HEADER ===== */
+header{
+  min-height:70vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:40px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.6)),
+    radial-gradient(circle at top,#1d3557,#023047,#001219);
+}
+header h1{font-size:3rem;margin-bottom:10px}
+header p{font-size:1.2rem;max-width:800px}
+
+/* ===== CONTENT ===== */
+section{max-width:1200px;margin:auto;padding:30px}
+.card{
+  background:rgba(255,255,255,.97);
+  border-radius:18px;
+  padding:40px;
+  margin:50px 0;
+  box-shadow:0 12px 25px rgba(0,0,0,.25)
+}
+h2{color:#005f73}
+h3{color:#0a9396}
+
+button{
+  padding:14px 24px;
+  border:none;
+  border-radius:12px;
+  background:#0a9396;
+  color:white;
+  font-size:16px;
+  cursor:pointer
+}
+button:hover{background:#087f84}
+
+footer{
+  text-align:center;
+  color:white;
+  padding:50px 20px;
+  background:#001219;
+  margin-top:100px
+}
+
+/* ===== GAME OVERLAY ===== */
+#gameOverlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.95);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:9999
+}
+#gameBox{
+  background:#001d2e;
+  padding:30px;
+  border-radius:20px;
+  text-align:center
+}
+canvas{
+  background:linear-gradient(to bottom,#023047,#219ebc,#8ecae6);
+  border:4px solid #0a9396;
+  border-radius:14px;
+  display:block;
+  margin:auto
+}
+
+.quiz-question{margin:30px 0}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Southern Resident Orcas of Washington State</h1>
+<p>A deep, science‑based guide to the most endangered orcas on Earth — and how human choices decide their future.</p>
+</header>
+
+<section>
+
+<div class="card"><h2>Introduction</h2><p>Southern Resident killer whales live in one of the most human‑impacted marine environments on the planet: the Salish Sea. These orcas are not only biologically unique, but culturally complex, socially bonded, and deeply dependent on healthy ecosystems. Their survival reflects the health of rivers, forests, oceans, and climate systems across the Pacific Northwest.</p><p>This article provides an in‑depth look at who these orcas are, how they live, why they are endangered, and what science tells us about their future.</p></div>
+
+<div class="card"><h2>Identity and Classification</h2><p>Southern Residents are a distinct ecotype of <em>Orcinus orca</em>. They are fish‑eating specialists, genetically separate from transient and offshore orcas. Decades of research show they rarely interbreed with other populations.</p><p>They are divided into three pods — J, K, and L — each with unique call dialects passed down through generations.</p></div>
+
+<div class="card"><h2>Family Structure</h2><p>Orca society is matriarchal. Calves stay with their mothers for life. Grandmothers play a key survival role by sharing ecological knowledge, especially during times of food scarcity.</p></div>
+
+<div class="card"><h2>Intelligence and Emotion</h2><p>Southern Residents possess large, highly folded brains. They demonstrate empathy, cooperation, grief, and long‑term memory. These traits are critical for survival in complex environments.</p></div>
+
+<div class="card"><h2>Dietary Specialization</h2><p>Chinook salmon make up the majority of their diet. These fish are rich in fat and energy. When Chinook decline, orcas experience starvation, pregnancy loss, and weakened immune systems.</p></div>
+
+<div class="card"><h2>Habitat and Movement</h2><p>The Salish Sea is their seasonal core habitat. During winter, they migrate along the West Coast, tracking salmon runs from Washington to California.</p></div>
+
+<div class="card"><h2>Threats</h2><p>The three major threats are prey scarcity, toxic pollution, and underwater noise. These threats compound each other, increasing stress and energy loss.</p></div>
+
+<div class="card"><h2>Conservation Efforts</h2><p>Solutions include salmon habitat restoration, dam removal, pollution cleanup, vessel regulations, and Indigenous‑led stewardship. Conservation is not a single action but a coordinated, long‑term effort involving science, policy, and community behavior.</p><p>Federal recovery plans in the United States and Canada focus on increasing prey availability, reducing vessel disturbance, and cleaning up toxic contaminants. These plans are informed by decades of peer‑reviewed research.</p></div>
+
+<div class="card"><h2>Historical Population Trends</h2><p>In the mid‑20th century, Southern Resident orcas were heavily impacted by live captures for marine parks. Between the 1960s and 1970s, nearly 50 individuals were removed from the population. This caused severe disruption to pod structure and long‑term population decline.</p><p>By the 1990s, the population briefly rebounded due to protection laws, but declines resumed as salmon populations collapsed and pollution accumulated.</p></div>
+
+<div class="card"><h2>Detailed Pod Breakdown</h2><h3>J Pod</h3><p>J Pod is the most frequently observed pod in the Salish Sea and consists of multiple matrilines led by experienced females. Members of J Pod are often the focus of long‑term behavioral studies.</p><h3>K Pod</h3><p>K Pod typically ranges farther offshore and has experienced some of the highest mortality rates in recent decades.</p><h3>L Pod</h3><p>L Pod is the largest pod historically but has suffered major losses, including multiple reproductive females.</p></div>
+
+<div class="card"><h2>Named Individuals</h2><p>Each Southern Resident orca is cataloged and named by researchers. Individuals such as J35 (Tahlequah), known for carrying her deceased calf for 17 days, have become global symbols of the population’s struggle.</p><p>Names and alphanumeric IDs help scientists track health, lineage, and survival over decades.</p></div>
+
+<div class="card"><h2>Reproduction and Calf Survival</h2><p>Southern Resident females give birth approximately once every 5–10 years. Calf survival is directly linked to food availability and maternal health.</p><p>High levels of stress hormones and contaminants can cause miscarriages and stillbirths.</p></div>
+
+<div class="card"><h2>Pollution and Bioaccumulation</h2><p>Persistent organic pollutants such as PCBs accumulate in orca blubber. During periods of starvation, these toxins are released into the bloodstream, damaging immune and reproductive systems.</p></div>
+
+<div class="card"><h2>Noise Pollution Science</h2><p>Ship noise masks echolocation clicks used to locate salmon. Studies show foraging efficiency drops significantly in high‑traffic areas.</p></div>
+
+<div class="card"><h2>Climate Change Impacts</h2><p>Warming oceans alter salmon migration timing and reduce survival rates. Climate change amplifies all existing threats to Southern Resident orcas.</p></div>
+
+<div class="card"><h2>Indigenous Knowledge</h2><p>Coast Salish Tribes have honored orcas for thousands of years. Indigenous ecological knowledge contributes critical insights into sustainable marine stewardship.</p></div>
+
+<div class="card"><h2>Why This Matters</h2><p>The fate of Southern Resident orcas reflects the broader health of the Pacific Northwest ecosystem. Saving them requires restoring rivers, protecting oceans, and changing human behavior.</p></div>
+
+<div class="card"><h2>Interactive Simulation</h2><p>Experience survival from an orca’s perspective in the Salish Sea.</p>
+<button onclick="openGame()">Play Salish Sea Survival</button>
+</div>
+
+<div class="card"><h2>Final Knowledge Test</h2>
+<div class="quiz-question">1. Primary food source? — Chinook salmon</div>
+<div class="quiz-question">2. Number of pods? — Three</div>
+<div class="quiz-question">3. Main habitat? — Salish Sea</div>
+<div class="quiz-question">4. Social structure? — Matriarchal</div>
+<div class="quiz-question">5. Major threats? — Food, pollution, noise</div>
+<div class="quiz-question">6. Communication is… — Learned</div>
+<div class="quiz-question">7. Orcas are part of which family? — Dolphins</div>
+<div class="quiz-question">8. Females can live… — 80+ years</div>
+<div class="quiz-question">9. Salmon loss causes… — Starvation</div>
+<div class="quiz-question">10. Recovery requires… — Ecosystem restoration</div>
+</div>
+
+</section>
+
+<footer><p>Protect the Southern Resident Orcas 🌊🐋</p></footer>
+
+<!-- ===== GAME ===== -->
+<div id="gameOverlay">
+  <div id="gameBox">
+    <h2 style="color:white">Salish Sea Survival</h2>
+    <canvas id="game" width="420" height="420" tabindex="0"></canvas>
+    <p style="color:white">Use arrow keys. Hit a wall = restart.</p>
+    <button onclick="closeGame()">Exit</button>
+  </div>
+</div>
+
+<script>
+const overlay=document.getElementById('gameOverlay');
+const canvas=document.getElementById('game');
+const ctx=canvas.getContext('2d');
+const grid=20;
+let orca=[{x:200,y:200}];
+let dx=grid,dy=0;
+let fish={x:100,y:100};
+let running=true;
+
+function openGame(){
+  overlay.style.display='flex';
+  document.body.style.overflow='hidden';
+  canvas.focus();
+}
+function closeGame(){
+  overlay.style.display='none';
+  document.body.style.overflow='auto';
+}
+
+
+
+function draw(){
+  ctx.clearRect(0,0,420,420);
+  ctx.fillStyle='#fb8500';
+  ctx.fillRect(fish.x,fish.y,grid,grid);
+  ctx.fillStyle='#000';
+  orca.forEach(p=>ctx.fillRect(p.x,p.y,grid,grid));
+}
+
+function update(){
+  if(!running) return;
+  const head={x:orca[0].x+dx,y:orca[0].y+dy};
+  if(head.x<0||head.y<0||head.x>=420||head.y>=420){
+    alert('Overfishing collapses the ecosystem. Restarting.');
+    orca=[{x:200,y:200}];dx=grid;dy=0;return;
+  }
+  orca.unshift(head);
+  if(head.x===fish.x&&head.y===fish.y){
+    fish.x=Math.floor(Math.random()*21)*grid;
+    fish.y=Math.floor(Math.random()*21)*grid;
+  } else { orca.pop(); }
+}
+
+// ===== GAME SPEED CONTROL =====
+let lastTime = 0;
+const speed = 108; // milliseconds per move (higher = slower)
+
+function loop(timestamp){
+  if(timestamp - lastTime > speed){
+    update();
+    draw();
+    lastTime = timestamp;
+  }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+document.addEventListener('keydown',e=>{
+  if(overlay.style.display!=='flex') return;
+  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)) e.preventDefault();
+  if(e.key==='ArrowUp'&&dy===0){dx=0;dy=-grid}
+  if(e.key==='ArrowDown'&&dy===0){dx=0;dy=grid}
+  if(e.key==='ArrowLeft'&&dx===0){dx=-grid;dy=0}
+  if(e.key==='ArrowRight'&&dx===0){dx=grid;dy=0}
+});
+</script>
+
+</body>
+</html>
